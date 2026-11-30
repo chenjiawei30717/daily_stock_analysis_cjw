@@ -1,6 +1,12 @@
 {
   "dates": [
     {
+      "date": "2026-11-30",
+      "selection": false,
+      "market_review": true,
+      "dashboard": true
+    },
+    {
       "date": "2026-11-27",
       "selection": false,
       "market_review": true,
@@ -493,5 +499,5 @@
       "dashboard": true
     }
   ],
-  "latest": "2026-11-27"
+  "latest": "2026-11-30"
 }
